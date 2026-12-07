@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Harish Krishnamoorthy animated banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="0.6" stop-color="#0f1b2e"/>
+      <stop offset="1" stop-color="#14305a"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4DA3FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4DA3FF" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#4DA3FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="wipe1">
+      <rect x="60" y="100" height="80" width="0">
+        <animate attributeName="width" values="0;1000;1000;0" keyTimes="0;0.35;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="wipe2">
+      <rect x="60" y="195" height="40" width="0">
+        <animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.2;0.55;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- grid -->
+  <g stroke="#4DA3FF" stroke-opacity="0.07">
+    <line x1="0" y1="50" x2="1200" y2="50"/><line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/><line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="200" y1="0" x2="200" y2="300"/><line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/><line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- pulsing nodes (right side) -->
+  <g fill="#4DA3FF" filter="url(#glow)">
+    <circle cx="1000" cy="70" r="4"><animate attributeName="r" values="3;7;3" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="140" r="4"><animate attributeName="r" values="3;7;3" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="210" r="4"><animate attributeName="r" values="3;7;3" dur="2.4s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="230" r="4"><animate attributeName="r" values="3;7;3" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <g stroke="#4DA3FF" stroke-opacity="0.4" fill="none">
+    <path d="M1000,70 L1080,140 L1000,210 L1130,230"/>
+  </g>
+
+  <!-- scan line -->
+  <rect x="-120" y="0" width="120" height="300" fill="url(#scan)">
+    <animate attributeName="x" values="-120;1200" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- text -->
+  <text x="60" y="70" font-family="Consolas,Menlo,monospace" font-size="14" fill="#4DA3FF">&lt;full_stack_developer /&gt;</text>
+
+  <g clip-path="url(#wipe1)">
+    <text x="60" y="160" font-family="Consolas,Menlo,monospace" font-size="54" font-weight="700" fill="#F2F6FF" letter-spacing="2">HARISH KRISHNAMOORTHY</text>
+  </g>
+
+  <g clip-path="url(#wipe2)">
+    <text x="60" y="225" font-family="Consolas,Menlo,monospace" font-size="20" fill="#4DA3FF">.NET Core  •  Angular  •  SQL Server  •  Microservices</text>
+  </g>
+
+  <text x="60" y="272" font-family="Consolas,Menlo,monospace" font-size="14" fill="#8fa3bf">Sharjah, UAE  ·  BSc (Hons) Software Engineering, University of Stirling</text>
+
+  <!-- cursor -->
+  <rect x="1160" y="115" width="3" height="50" fill="#4DA3FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
